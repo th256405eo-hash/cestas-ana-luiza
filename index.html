@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cestas de Presente Ana Luíza | Formiga - MG</title>
+  <meta name="description" content="Presentes prontos e personalizados com carinho para tornar cada momento inesquecível em Formiga - MG. Encomende sua cesta pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="coffee">
+
+  <!-- Barra de Navegação Fixa -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand" aria-label="Cestas de Presente Ana Luíza">
+        <span class="brand-name">Ana Luíza</span>
+        <span class="brand-tag">Formiga • MG</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação rápida">
+        <a href="#cesta-felicidade">Felicidade</a>
+        <a href="#cesta-amor">Amor</a>
+        <a href="#cesta-natal">Natal</a>
+        <a href="#cesta-felicidade-max">MAX</a>
+        <a href="#cesta-fitness">Fitness</a>
+        <a href="#como-encomendar">Encomendar</a>
+      </nav>
+
+      <button type="button" class="cart-trigger" id="header-cart-btn" aria-label="Abrir carrinho de compras">
+        <svg class="icon-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span class="cart-label">Carrinho</span>
+        <span class="cart-badge" id="header-cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero theme-section" data-theme="coffee">
+      <div class="container hero-content">
+        <span class="eyebrow">Formiga - MG • Entrega &amp; Retirada</span>
+        <h1>Cestas de Presente Ana Luíza</h1>
+        <p class="hero-subtitle">
+          Presentes prontos e personalizados com carinho para tornar cada momento inesquecível em Formiga - MG
+        </p>
+        <div class="hero-actions">
+          <a href="#cesta-felicidade" class="btn btn-primary btn-lg">Ver Catálogo</a>
+          <a href="#como-encomendar" class="btn btn-outline btn-lg">Como Encomendar</a>
+        </div>
+        <div class="hero-highlights" aria-label="Destaques">
+          <div class="highlight-pill">Prontas para presentear</div>
+          <div class="highlight-pill">Cartão personalizado</div>
+          <div class="highlight-pill">Pedido rápido via WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine das Cestas -->
+    <div id="catalogo">
+      <!-- 1. Cesta da Felicidade -->
+      <section id="cesta-felicidade" class="basket-section theme-section" data-theme="coffee">
+        <div class="container basket-grid">
+          <div class="basket-media">
+            <div class="image-frame">
+              <img src="./imagens/cesta-felicidade.jpg" alt="Cesta da Felicidade com cerveja Corona Extra, salame fatiado e amendoim crocante Pettiz" loading="eager">
+            </div>
+          </div>
+          <div class="basket-info">
+            <span class="basket-kicker">Edição Happy Hour</span>
+            <h2>Cesta da Felicidade</h2>
+            <p class="basket-description">
+              Ideal para celebrar momentos leves e surpreender com um mimo saboroso de happy hour.
+            </p>
+            <div class="basket-items-box">
+              <h3>O que vem na cesta:</h3>
+              <ul class="basket-items">
+                <li>Cerveja Corona Extra</li>
+                <li>Salame fatiado</li>
+                <li>Amendoim crocante Pettiz</li>
+              </ul>
+            </div>
+            <div class="basket-price-row">
+              <span class="price-label">Valor</span>
+              <span class="basket-price">R$ 80,00</span>
+            </div>
+            <div class="basket-actions">
+              <button type="button" class="btn btn-primary add-to-cart-btn" data-id="felicidade">
+                Adicionar ao Carrinho
+              </button>
+              <button type="button" class="btn btn-outline buy-now-btn" data-id="felicidade">
+                Comprar agora
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Cesta do Amor -->
+      <section id="cesta-amor" class="basket-section theme-section" data-theme="love">
+        <div class="container basket-grid basket-grid--reverse">
+          <div class="basket-media">
+            <div class="image-frame">
+              <img src="./imagens/cesta-amor.jpg" alt="Cesta do Amor com balão de coração, Coca-Cola, barra de chocolate e chocolates variados" loading="lazy">
+            </div>
+          </div>
+          <div class="basket-info">
+            <span class="basket-kicker">Edição Romântica</span>
+            <h2>Cesta do Amor</h2>
+            <p class="basket-description">
+              O presente romântico perfeito para declarar seu carinho e adoçar o dia de quem você ama.
+            </p>
+            <div class="basket-items-box">
+              <h3>O que vem na cesta:</h3>
+              <ul class="basket-items">
+                <li>Balão de coração</li>
+                <li>Coca-Cola</li>
+                <li>Barra de chocolate</li>
+                <li>Chocolates variados</li>
+              </ul>
+            </div>
+            <div class="basket-price-row">
+              <span class="price-label">Valor</span>
+              <span class="basket-price">R$ 80,00</span>
+            </div>
+            <div class="basket-actions">
+              <button type="button" class="btn btn-primary add-to-cart-btn" data-id="amor">
+                Adicionar ao Carrinho
+              </button>
+              <button type="button" class="btn btn-outline buy-now-btn" data-id="amor">
+                Comprar agora
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Cesta Natal -->
+      <section id="cesta-natal" class="basket-section theme-section" data-theme="christmas">
+        <div class="container basket-grid">
+          <div class="basket-media">
+            <div class="image-frame">
+              <img src="./imagens/cesta-natal.jpg" alt="Cesta Natal com Panetone Feliz Natal, kit de chocolates e duas latas de Coca-Cola" loading="lazy">
+            </div>
+          </div>
+          <div class="basket-info">
+            <span class="basket-kicker">Edição Festiva</span>
+            <h2>Cesta Natal</h2>
+            <p class="basket-description">
+              Clássica e festiva, pensada para tornar a celebração de Natal ainda mais especial.
+            </p>
+            <div class="basket-items-box">
+              <h3>O que vem na cesta:</h3>
+              <ul class="basket-items">
+                <li>1 Panetone Feliz Natal</li>
+                <li>1 kit de chocolates (KitKat, Charge, Prestígio e outros)</li>
+                <li>2 latas de Coca-Cola</li>
+              </ul>
+            </div>
+            <div class="basket-price-row">
+              <span class="price-label">Valor</span>
+              <span class="basket-price">R$ 120,00</span>
+            </div>
+            <div class="basket-actions">
+              <button type="button" class="btn btn-primary add-to-cart-btn" data-id="natal">
+                Adicionar ao Carrinho
+              </button>
+              <button type="button" class="btn btn-outline buy-now-btn" data-id="natal">
+                Comprar agora
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Cesta da Felicidade MAX -->
+      <section id="cesta-felicidade-max" class="basket-section theme-section" data-theme="amber">
+        <div class="container basket-grid basket-grid--reverse">
+          <div class="basket-media">
+            <div class="image-frame">
+              <img src="./imagens/cesta-felicidade-max.jpg" alt="Cesta da Felicidade MAX com duas cervejas Corona Extra, batata Ruffles, amendoim, salame e copo de vidro" loading="lazy">
+            </div>
+          </div>
+          <div class="basket-info">
+            <span class="basket-kicker">Edição Premium</span>
+            <h2>Cesta da Felicidade MAX</h2>
+            <p class="basket-description">
+              Versão completa e caprichada para brindar em grande estilo, com petiscos variados e copo exclusivo.
+            </p>
+            <div class="basket-items-box">
+              <h3>O que vem na cesta:</h3>
+              <ul class="basket-items">
+                <li>2 cervejas Corona Extra</li>
+                <li>Batata Ruffles</li>
+                <li>Amendoim / petiscos</li>
+                <li>Salame</li>
+                <li>1 copo de vidro</li>
+              </ul>
+            </div>
+            <div class="basket-price-row">
+              <span class="price-label">Valor</span>
+              <span class="basket-price">R$ 150,00</span>
+            </div>
+            <div class="basket-actions">
+              <button type="button" class="btn btn-primary add-to-cart-btn" data-id="felicidade-max">
+                Adicionar ao Carrinho
+              </button>
+              <button type="button" class="btn btn-outline buy-now-btn" data-id="felicidade-max">
+                Comprar agora
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Cesta Fitness -->
+      <section id="cesta-fitness" class="basket-section theme-section" data-theme="fitness">
+        <div class="container basket-grid">
+          <div class="basket-media">
+            <div class="image-frame">
+              <img src="./imagens/cesta-fitness.jpg" alt="Cesta Fitness com Cereal Mix, Nesfit, suco de uva The Natural One, YoPRO 15g, barras e água de coco" loading="lazy">
+            </div>
+          </div>
+          <div class="basket-info">
+            <span class="basket-kicker">Edição Saudável</span>
+            <h2>Cesta Fitness</h2>
+            <p class="basket-description">
+              Energia, sabor e equilíbrio em uma opção saudável para quem gosta de se cuidar sem abrir mão do prazer.
+            </p>
+            <div class="basket-items-box">
+              <h3>O que vem na cesta:</h3>
+              <ul class="basket-items">
+                <li>Cereal Mix e Nesfit</li>
+                <li>Suco de uva The Natural One</li>
+                <li>Bebida proteica YoPRO 15g</li>
+                <li>Barras / snacks</li>
+                <li>Água de coco</li>
+              </ul>
+            </div>
+            <div class="basket-price-row">
+              <span class="price-label">Valor</span>
+              <span class="basket-price">R$ 150,00</span>
+            </div>
+            <div class="basket-actions">
+              <button type="button" class="btn btn-primary add-to-cart-btn" data-id="fitness">
+                Adicionar ao Carrinho
+              </button>
+              <button type="button" class="btn btn-outline buy-now-btn" data-id="fitness">
+                Comprar agora
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Como Encomendar / Contato -->
+    <section id="como-encomendar" class="order-section theme-section" data-theme="coffee">
+      <div class="container order-container">
+        <span class="eyebrow">Atendimento Personalizado</span>
+        <h2>Como Encomendar sua Cesta</h2>
+        <p class="order-lead">
+          Fazer seu pedido é simples, rápido e direto pelo WhatsApp em Formiga - MG.
+        </p>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Escolha suas cestas</h3>
+            <p>Adicione uma ou mais cestas ao carrinho ou clique em “Comprar agora” no modelo desejado.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Personalize o pedido</h3>
+            <p>No carrinho, informe a mensagem do cartão ou o endereço de entrega em Formiga - MG.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Combine pelo WhatsApp</h3>
+            <p>Finalize o pedido e combine a entrega ou retirada diretamente pelo WhatsApp (37) 99997-6785.</p>
+          </article>
+        </div>
+
+        <div class="contact-cta">
+          <a href="https://wa.me/5537999976785?text=Ol%C3%A1%20Ana%20Lu%C3%ADza!%20Gostaria%20de%20saber%20mais%20sobre%20as%20cestas%20de%20presente." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Falar no WhatsApp: (37) 99997-6785
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Cestas de Presente Ana Luíza</strong>
+        <p>Formiga - MG • Presentes prontos e personalizados com carinho</p>
+      </div>
+      <div class="footer-contact">
+        <span>WhatsApp: <a href="https://wa.me/5537999976785" target="_blank" rel="noopener noreferrer">(37) 99997-6785</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do Carrinho (Mobile & Desktop) -->
+  <button type="button" class="floating-cart-btn" id="floating-cart-btn" aria-label="Abrir carrinho">
+    <svg class="icon-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="9" cy="21" r="1"></circle>
+      <circle cx="20" cy="21" r="1"></circle>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+    </svg>
+    <span class="floating-cart-count" id="floating-cart-count">0</span>
+  </button>
+
+  <!-- Drawer Lateral do Carrinho -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+    <div class="cart-drawer-header">
+      <h2 id="cart-drawer-title">Seu Carrinho</h2>
+      <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="Fechar carrinho">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-items-container">
+      <!-- Itens renderizados via JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-notes-group">
+        <label for="cart-notes">Observações ou mensagem do cartão (opcional)</label>
+        <textarea id="cart-notes" rows="2" placeholder="Ex: Mensagem do cartão, nome do presenteado ou endereço de entrega em Formiga - MG"></textarea>
+      </div>
+
+      <div class="cart-total-row">
+        <span>Total do Pedido</span>
+        <strong id="cart-total-value">R$ 0,00</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="checkout-whatsapp-btn">
+        Finalizar Pedido no WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast de Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
